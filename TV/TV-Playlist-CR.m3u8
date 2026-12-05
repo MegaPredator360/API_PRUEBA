@@ -1,54 +1,53 @@
 #EXTINF:-1 tvg-id="Canal1.cr",Canal 1 (720p)
 https://vid.canal1cr.com:3424/multi_live/play_1080.m3u8
-#EXTINF:-1 tvg-id="Canal3KMKTV.cr@SD",Canal 3 KMK TV (1080p) [Not 24/7]
-https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
-#EXTINF:-1 tvg-id="Canal4.cr",Canal 4 (720p)
-http://24.152.54.30:8085/play/a02y/index.m3u8
+#EXTINF:-1 tvg-id="Canal2.cr",CDR Canal 2 (720p)
+https://d1z2wbg3v3ad8l.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 tvg-id="Canal4.cr@SD",Canal 4 (720p)
+https://d2pdmpypqinyd5.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="Canal6.cr",Canal 6 (720p)
-http://45.5.119.97:12500/play/a047/index.m3u8
+https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="Teletica7.cr",Canal 7 Teletica (1080p)
 http://45.163.139.42:8000/play/a02k/index.m3u8
-#EXTINF:-1 tvg-id="Canal8.cr",Canal 8 (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="Canal8.cr",Canal 8 (720p)
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
-#EXTINF:-1 tvg-id="Canal10.cr",Canal 10 (576i) [Geo-blocked]
-https://acceso.mediosdecostarica.com:3606/live/canal10costaricalive.m3u8
+#EXTINF:-1 tvg-id="Canal10.cr",Canal 10 (576i)
+https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr",Canal 11 (720p) [Geo-blocked]
-http://45.186.106.207:8000/play/a09v/index.m3u8
+https://d1xi959ygvr37r.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="TreceCostaRicaTelevision.cr",Canal 13 (1080p)
 http://190.83.15.112:8000/play/a0c0/index.m3u8
-#EXTINF:-1 tvg-id="TVN14.cr",Canal 14 San Carlos (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVN14.cr",Canal 14 San Carlos (720p)
 http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="QuinceUCR.cr",Canal 15 UCR (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="QuinceUCR.cr",Canal 15 UCR (720p)
 https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal17TVNosara.cr@HD",Canal 17 TV Nosara (720p)
-https://latamvdo.com:3870/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="OPA.cr@SD",¡OPA! Canal 38 (1080i) [Geo-blocked]
+https://nosaravdo.online:3707/stream/play.m3u8
+#EXTINF:-1 tvg-id="Trivision36.cr@SD",Trivision 36 (720p)
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=
+#EXTINF:-1 tvg-id="OPA.cr@SD",¡OPA! Canal 38 (1080i)
 https://5fe2654d6127d.streamlock.net/genteopabackup/videogenteopabackup/playlist.m3u8
-#EXTINF:-1 tvg-id="ExtraTV42.cr",Extra TV Canal 42 (480p)
-http://167.250.223.26:9998/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="360RFTV.cr",360 RFTV (576p) [Geo-blocked]
+#EXTINF:-1 tvg-id="ExtraTV42.cr",Extra TV Canal 42
+https://d2uw0okduaspth.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 tvg-id="360RFTV.cr",360 RFTV (576p)
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
 #EXTINF:-1 tvg-id="AgrotendenciaTV.cr",Agrotendencia TV (1080p)
-http://179.63.6.12:9000/play/a001
-#EXTINF:-1 tvg-id="AntenaSeisTV.cr",Antena Seis TV (720p) [Geo-blocked]
+https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
+#EXTINF:-1 tvg-id="AntenaSeisTV.cr",Antena Seis TV (720p)
 https://video1.azulstream.com:8081/antenaseistv/index.m3u8
-#EXTINF:-1 tvg-id="CartagoMediosTV.cr",Cartago Medios TV (720p)
-https://acceso.mediosdecostarica.com:3511/live/cartagomediostvlive.m3u8
-#EXTINF:-1 tvg-id="ColosalTV.cr",Colosal TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="ColosalTV.cr",Colosal TV (720p)
 http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr",Costa Rica Channel (720p)
 https://video0.rogohosting.com:19360/8006/8006.m3u8
 #EXTINF:-1 tvg-id="CotoBrusTV.cr",Coto Brus TV (720p)
 https://cloudvideo.servers10.com:8081/8030/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr",Enlace (720p)
-https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+https://livecdnusa.enlace.plus/enlace/0/index.m3u8
 #EXTINF:-1 tvg-id="EnlaceJuvenil.cr",Enlace Juvenil Canal 87
-https://livecdn.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8
+https://livecdnusa.enlace.plus/ejtv/0/index.m3u8
 #EXTINF:-1 tvg-id="ExtremaTV.cr",Extrema TV (720p)
 https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="FUTV.cr" http-referrer="https://www.futvcr.com/",FUTV Costa Rica (1080p)
-#EXTVLCOPT:http-referrer=https://www.futvcr.com/
-http://190.92.10.66:4000/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="GAMTVcr.cr@SD",GAMTV.cr (720p)
 https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
 #EXTINF:-1 tvg-id="GarabitoTV.cr",Garabito TV (720p)
@@ -67,45 +66,35 @@ https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
 https://videohd.live:19360/8076/8076.m3u8
 #EXTINF:-1 tvg-id="88Stereo.cr",Radio 88 Stereo (720p) [Not 24/7]
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
-#EXTINF:-1 tvg-id="RetroxTV.cr@SD",Retrox TV (720p)
-https://tvservices.fullhd-streaming.com:3963/live/tvgroupretroxtvlive.m3u8
 #EXTINF:-1 tvg-id="SanJoseTV.cr",San José TV (1080p)
 https://rtmp.info/sanjosetv/envivo/playlist.m3u8
 #EXTINF:-1 tvg-id="SanVitoTelevision.cr",San Vito Televisión (720p)
-https://acceso.mediosdecostarica.com:3422/hybrid/play.m3u8
+https://acceso.mediosdecostarica.com:3134/live/sstv2372live.m3u8
 #EXTINF:-1 tvg-id="SarapiquiTV.cr",Sarapiqui TV (720p) [Not 24/7]
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8
 #EXTINF:-1 tvg-id="SOYPlanchaTV.cr",SOY Plancha TV (720p)
 https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
 #EXTINF:-1,Super Canal - Meganet.TV (720p)
-https://video20.klm99.com:3080/live/superradiotvlive.m3u8
-#EXTINF:-1 tvg-id="TDMas.cr",TD+ HD (1080p)
-http://181.78.109.48:9998/play/a00q/index.m3u8
+https://183.giatvcdn.com/giatv/giatv-Supercanal/Supercanal/chunks.m3u8
 #EXTINF:-1 tvg-id="TDMas2.cr",TD+2 HD (1080p)
 http://45.171.64.30:8800/play/a00q
 #EXTINF:-1 tvg-id="TeleUno.cr",Tele Uno (720p) [Not 24/7]
 http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleBrunca.cr",TeleBrunca (720p) [Not 24/7]
-https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
 #EXTINF:-1 tvg-id="Telefides.cr",Telefides (720p)
-https://s2.cwebtv.net:4433/telefides/telefides/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleMas.cr",TeleMas (480p) [Geo-blocked]
-https://mist01.homestream.fun/hls/tlmas904/0_1/index.m3u8
-#EXTINF:-1,Teletica Radio (1080p)
-http://190.7.192.162:8007/play/s11
+https://5eac7b031d945.streamlock.net/TELEFIDES/TELEFIDES/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleMas.cr",TeleMas (480p)
+https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TeleredTelevision.cr" http-referrer="https://teleredtelevision.com/",Telered Television (576p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://teleredtelevision.com/
 https://k20.usastreams.com:8081/telered/index.m3u8
 #EXTINF:-1 tvg-id="TeleSURCostaRica.cr",TeleSUR Costa Rica (720p) [Not 24/7]
 https://s1.tvdatta.com:3582/live/telesurlive.m3u8
 #EXTINF:-1 tvg-id="TicaVision.cr@SD",TicaVision
-https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
-#EXTINF:-1 tvg-id="TigoSports.cr",Tigo Sports (Costa Rica)
-http://168.228.44.241:9998/play/a04v/index.m3u8
+https://5eac7b031d945.streamlock.net/TICAVISION/_definst_/TICAVISION/playlist.m3u8
 #EXTINF:-1 tvg-id="TDtv.cr",Turrialba TDtv (720p)
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-id="TVRetroPalmares",TV Retro Palmares 42
-https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/chunks.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal9.cr",TV Sur Canal 9 (620p) [Not 24/7]
 http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr",TV Sur Canal 14 (1080p)
@@ -121,6 +110,6 @@ https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
 #EXTINF:-1 tvg-id="VoiceOverRadioTV.cr",VoiceOver Radio TV (720p)
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
 #EXTINF:-1 tvg-id="XpressoJovenRadio.cr",Xpresso Joven Radio (720p)
-https://vivo.solumedia.com:19360/xpressojoven/xpressojoven.m3u8
+https://stmv1.novacasthd.in/xpressotv/xpressotv/playlist.m3u8
 #EXTINF:-1 tvg-id="ZurquiTV.cr",Zurquí TV (720p)
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
